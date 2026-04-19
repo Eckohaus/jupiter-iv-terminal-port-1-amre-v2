@@ -2,6 +2,7 @@ using AMRE.Client.Pages;
 using AMRE.Components;
 
 var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddControllers();
 
 // Add services to the container.
 builder.Services.AddRazorComponents()
@@ -30,4 +31,5 @@ app.MapRazorComponents<App>()
     .AddInteractiveWebAssemblyRenderMode()
     .AddAdditionalAssemblies(typeof(AMRE.Client._Imports).Assembly);
 
+app.MapControllers();
 app.Run();

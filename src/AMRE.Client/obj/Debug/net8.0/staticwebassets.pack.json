@@ -1,0 +1,37 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\CorvinDhali\\OneDrive - Eckohaus Limited\\Production Administration\\PreProduction\\GitHub\\Terminal\\jupiter-iv-terminal-port-1-amre-v2\\src\\AMRE.Client\\bin\\Debug\\net8.0\\wwwroot\\_framework\\blazor.webassembly.js",
+      "PackagePath": "staticwebassets\\_framework\\blazor.webassembly.js"
+    },
+    {
+      "Id": "C:\\Users\\CorvinDhali\\OneDrive - Eckohaus Limited\\Production Administration\\PreProduction\\GitHub\\Terminal\\jupiter-iv-terminal-port-1-amre-v2\\src\\AMRE.Client\\obj\\Debug\\net8.0\\compressed\\00rbcekvsk.gz",
+      "PackagePath": "staticwebassets\\_framework\\blazor.webassembly.js.gz"
+    },
+    {
+      "Id": "C:\\Users\\CorvinDhali\\OneDrive - Eckohaus Limited\\Production Administration\\PreProduction\\GitHub\\Terminal\\jupiter-iv-terminal-port-1-amre-v2\\src\\AMRE.Client\\wwwroot\\appsettings.Development.json",
+      "PackagePath": "staticwebassets\\appsettings.Development.json"
+    },
+    {
+      "Id": "C:\\Users\\CorvinDhali\\OneDrive - Eckohaus Limited\\Production Administration\\PreProduction\\GitHub\\Terminal\\jupiter-iv-terminal-port-1-amre-v2\\src\\AMRE.Client\\wwwroot\\appsettings.json",
+      "PackagePath": "staticwebassets\\appsettings.json"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.AMRE.Client.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.AMRE.Client.props",
+      "PackagePath": "build\\AMRE.Client.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.AMRE.Client.props",
+      "PackagePath": "buildMultiTargeting\\AMRE.Client.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.AMRE.Client.props",
+      "PackagePath": "buildTransitive\\AMRE.Client.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
